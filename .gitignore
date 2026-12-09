@@ -1,0 +1,5 @@
+*.pem
+*.tfstate*
+.env
+secrets/
+.DS_Store
