@@ -4,3 +4,4 @@
 secrets/
 .DS_Store
 .index_plan
+.last_deployed
