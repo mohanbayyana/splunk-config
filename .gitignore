@@ -3,3 +3,4 @@
 .env
 secrets/
 .DS_Store
+.index_plan
